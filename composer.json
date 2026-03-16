@@ -1,0 +1,23 @@
+{
+    "name": "optifystudio/apk-downloader",
+    "description": "PHP wrapper library for downloading APK files from Aptoide and APKPure.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "OptifyStudio\\ApkDownloader\\": "src/"
+        },
+        "files": [
+            "src/functions.php"
+        ]
+    },
+    "require": {
+        "php": "^8.1",
+        "ext-curl": "*",
+        "ext-dom": "*",
+        "ext-libxml": "*",
+        "ext-json": "*"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

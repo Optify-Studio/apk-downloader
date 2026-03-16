@@ -1,0 +1,23 @@
+/vendor/
+
+# Downloaded APK artifacts
+*.apk
+*.xapk
+*.apkm
+
+# Temporary download/debug files
+*.bin
+*.txt
+*.html
+*.gz
+
+# Local cookies and caches
+*_cookies.*
+cookies.*
+
+# Local test/bootstrap files
+/test.php
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
